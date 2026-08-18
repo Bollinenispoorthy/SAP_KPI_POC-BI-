@@ -1,0 +1,14 @@
+name: 'sap_kpi_phase2'
+version: '1.0.0'
+config-version: 2
+
+model-paths: ['models']
+
+models:
+  sap_kpi_phase2:
+    staging:
+      +materialized: view
+    silver:
+      +materialized: table
+    gold:
+      +materialized: table

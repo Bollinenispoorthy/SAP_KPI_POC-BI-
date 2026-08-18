@@ -1,0 +1,10 @@
+version: 2
+sources:
+  - name: bronze
+    database: SAP_KPI_V2
+    schema: BRONZE
+    tables:
+      - name: SAP_MARD
+      - name: SAP_VBAP
+      - name: SAP_VBEP
+      - name: SAP_MDTB

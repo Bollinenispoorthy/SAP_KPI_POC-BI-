@@ -1,0 +1,2 @@
+SELECT VBELN,POSNR,ETENR,WMENG,BDMNG,EDATU
+FROM {{ ref('stg_vbep') }}
